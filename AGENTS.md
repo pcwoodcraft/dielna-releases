@@ -24,3 +24,14 @@ break updates for all devices.
 ## Communication
 
 Respond in **Slovak**; Peter is not a professional developer.
+
+## Git checkpoints
+
+- After a user-approved write task, review the diff and run relevant checks.
+- Work on a `codex/*` or `agent/*` branch.
+- Commit only files from the current task, then push with
+  `git push -u origin HEAD` when the branch cannot deploy production.
+- Never automatically push `main` or `master`, force-push, create tags, merge,
+  publish a release, or deploy.
+- Do not commit or push a read-only audit, failed checks, incomplete work, or
+  unrelated changes; report the exact reason.
