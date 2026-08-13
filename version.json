@@ -1,9 +1,9 @@
 {
-  "version": "1.7.0",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/pcwoodcraft/dielna-releases/releases/download/v1.7.0/dielna-1.7.0.apk",
-  "sha256": "99e1b5d1f9f0631d75063b772ee377879d0a5e56008eb7855bf6506df7d61830",
-  "md5": "ce1df94a97e653361f43fdcf486dcb84",
-  "sizeBytes": 62689349,
-  "releasedAt": "2026-08-05"
+  "version": "1.8.0",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/pcwoodcraft/dielna-releases/releases/download/v1.8.0/dielna-1.8.0.apk",
+  "sha256": "0eb8578d8f40fd0f7226ea43496e147433a02ab1e3ec31a7e6376b57c751e90c",
+  "md5": "aee2294c7abdf08748df4df4b8805f43",
+  "sizeBytes": 62692897,
+  "releasedAt": "2026-08-13"
 }
